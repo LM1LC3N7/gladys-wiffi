@@ -23,6 +23,7 @@ receiver and the real channel on the loopback.
 
 ## Decisions
 
+- **Logo (2026-12-09)**: none (not found): the header logo of https://www.stall.biz (HA_LOGO png) is a blank 20x20 image, no press kit; /impressum and /agb have only a general copyright clause; holder Dr. Eugen Stall (sole proprietor) read in the impressum. Trademark notice added.
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and both `docker_image` tags (`ghcr.io/lm1lc3n7/gladys-wiffi:0.1.0`,
   main and `wiffi-push`).

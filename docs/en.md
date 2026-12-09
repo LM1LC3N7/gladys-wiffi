@@ -125,3 +125,5 @@ Internet. The integration sends nothing to the Wiffis and never commands them.
 `/data/wiffi.json` keeps the list of the Wiffis, their features and the time of
 their last telegram (32 Wiffis and 150 features per Wiffi at most), never a value.
 When it cannot be read, it is never written over and it is read again every 10 s.
+
+Wiffi and its logo are trademarks of Dr. Eugen Stall (stall.biz). This integration is unofficial and is not affiliated with, endorsed or sponsored by Dr. Eugen Stall (stall.biz).

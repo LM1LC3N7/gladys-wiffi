@@ -34,3 +34,5 @@ npm run mutants        # replays the mutants of test/mutants.mjs, one at a time
 
 Apache-2.0, see [LICENSE](LICENSE). Third-party notices:
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Wiffi and its logo are trademarks of Dr. Eugen Stall (stall.biz). This integration is unofficial and is not affiliated with, endorsed or sponsored by Dr. Eugen Stall (stall.biz).

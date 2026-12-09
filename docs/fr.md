@@ -129,3 +129,5 @@ jamais ce port sur Internet. L’intégration n’envoie rien aux Wiffis et ne l
 `/data/wiffi.json` garde la liste des Wiffis, leurs fonctions et l’heure de leur
 dernier télégramme (32 Wiffis et 150 fonctions par Wiffi au plus), jamais de valeur.
 S’il est illisible, il n’est jamais réécrit et il est relu toutes les 10 s.
+
+Wiffi et son logo sont des marques de Dr. Eugen Stall (stall.biz). Cette intégration est non officielle, sans lien avec Dr. Eugen Stall (stall.biz) ni approuvée par Dr. Eugen Stall (stall.biz).
