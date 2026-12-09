@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Trademark notice for Wiffi (no logo found on the official site)
@@ -39,6 +41,7 @@ the notes of the version's GitHub Release.
 - A Wiffi silent for the configured delay (5 min by default) is shown
   unreachable and named in the status, as is a sensor without a valid value.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-wiffi/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-wiffi/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-wiffi/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-wiffi/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-wiffi/releases/tag/v0.1.1
